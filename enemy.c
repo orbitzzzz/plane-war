@@ -34,7 +34,7 @@ void updateEnemies(Game *g)
 	}
 	/*找一个空位：alive为0的位置,把新生成的敌机放在空的位置*/
 	slot=-1;
-	for(int i=0;i<MAX_ENEMIES;i++){
+	for(i=0;i<MAX_ENEMIES;i++){
 		if(g->enemies[i].alive==0){
 			slot=i;
 			break;
