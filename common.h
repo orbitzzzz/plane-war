@@ -26,8 +26,8 @@ typedef struct {
     Bullet bullets[MAX_BULLETS];
     Enemy enemies[MAX_ENEMIES];
     int score;
-    int gameOver;    /* 0 = playing, 1 = game over */
-    int enemyTimer;  /* counter used to spawn enemies */
+    int gameOver;
+    int enemyTimer; 
 } Game;
 
 void initGame(Game *g);
