@@ -5,5 +5,7 @@
 #include "common.h"
 int main()
 {
-    
+    Game game;
+    initgame(&game);
+    return 0;
 }
