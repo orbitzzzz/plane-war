@@ -7,5 +7,22 @@ int main()
 {
     Game game;
     initgame(&game);
-    return 0;
+    while (1) {
+    if (_kbhit()) {
+        int key = _getch();
+        if (key == 'q' || key == 'Q') {
+            break;
+        } else {
+            handleKey(&game, key);
+        }
+    }
+
+    if (game.gameOver==0) {
+        updateGame(&game);
+    }
+
+    drawGame(&game);
+    Sleep(50);
+}
+return 0;
 }
