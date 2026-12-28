@@ -3,7 +3,7 @@
 #include<time.h>
 /*每过24帧尝试生成一架敌机*/
 #define ENEMY_SPAWN_TICKS  24
-/*每调用2次updataEnemies函数 才让敌机下移一格；数字越大越慢*/
+/*每调用3次updataEnemies函数 才让敌机下移一格；数字越大越慢*/
 #define ENEMY_MOVE_EVERY 3
 static int enemyMoveTimer=0;			/*敌机移动的计数器*/
 void initEnemies(Game *g)				/*开始的时候把敌机清空*/
