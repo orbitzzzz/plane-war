@@ -8,7 +8,7 @@ int main()
     Game game;  //定义了一个Game叫做game
     initGame(&game); //初始化game，函数写在game.c
     while (1) {
-    if (_kbhit()) /*kbhit来自windows.h用于检查按键*/{
+    if (_kbhit()) /*kbhit来自conio.h用于检查按键*/{
         int key = _getch();//有按键输入就getchar
         if (key == 'q' || key == 'Q') {
             break;//有q退出
